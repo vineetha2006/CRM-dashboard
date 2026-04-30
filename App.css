@@ -1,0 +1,174 @@
+/* 🌿 BASE */
+body {
+  margin: 0;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #8dcdd8, #cfd4dd);
+  color: #1f2937;
+}
+
+/* APP CONTAINER */
+.app {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* HEADER */
+h1 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #111827;
+}
+
+/* 🔍 TOP BAR */
+.top-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.top-bar input,
+.top-bar select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #718cb5;
+  background: rgb(242, 236, 236);
+  outline: none;
+}
+
+.top-bar input {
+  flex: 1;
+}
+
+/* 📝 FORM */
+.form-bar {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.form-bar input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #8aafe7;
+  flex: 1;
+}
+
+/* BUTTON */
+button {
+  background: #5942eb;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+/* 📦 CARD GRID */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 15px;
+}
+
+/* 🧾 CARD */
+.card {
+  background: rgb(244, 219, 219);
+  border-radius: 10px;
+  padding: 15px;
+  border: 1px solid #5280dd;
+  transition: 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* TEXT */
+.card h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #111827;
+}
+
+.card p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #292b2e;
+}
+
+/* STATUS BADGE */
+.status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.status.new {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.status.contacted {
+  background: #ecf4ad;
+  color: #8b3e04;
+}
+
+.status.converted {
+  background: #aef4c7;
+  color: #2bae5b;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 6px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 6px;
+  font-size: 13px;
+}
+
+/* DELETE BUTTON */
+.actions button:last-child {
+  background: #ef4444;
+}
+
+.actions button:last-child:hover {
+  background: #b91c1c;
+}
+.report {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.box {
+  flex: 1;
+  background: white;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.box h3 {
+  margin: 0;
+  color: #555;
+}
+
+.box p {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2563eb;
+}
